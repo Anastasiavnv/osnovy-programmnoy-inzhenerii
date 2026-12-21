@@ -1,0 +1,25 @@
+# Служебные файлы Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Файлы, создаваемые IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Результаты работы программ (создаются заново при запуске)
+genedata.txt
+result.dat
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
