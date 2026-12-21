@@ -23,3 +23,5 @@ result.dat
 .DS_Store
 Thumbs.db
 desktop.ini
+# Личные пояснения к задачам (не для репозитория)
+Lab_*/explanation.txt
