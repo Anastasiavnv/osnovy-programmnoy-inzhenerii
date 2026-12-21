@@ -202,7 +202,7 @@ def main():
     report = "\n".join(build_report(proteins, commands)) + "\n"
 
     # Признак "-" означает «вывести на экран» — так программу запускает
-    # провёрочный скрипт tools/check_samples.py
+    # проверочный скрипт tools/check_samples.py
     target = sys.argv[3] if len(sys.argv) > 3 else "genedata.txt"
 
     if target == "-":
