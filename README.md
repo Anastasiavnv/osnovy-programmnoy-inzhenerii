@@ -246,8 +246,6 @@ python Lab_5/A4.py Lab_5/data/sequences.0.txt Lab_5/data/commands.0.txt
    пользователей и по эффективности тренировок (ккал/мин), сравнительная
    диаграмма пользователей.
 
-Программа печатает отчёт в консоль и сохраняет диаграммы в `Lab_6/charts/`.
-Требуется `matplotlib`: `pip install matplotlib`.
 
 ```bash
 cd Lab_6
@@ -269,8 +267,6 @@ python fitness.py data/users.xml data/workouts.xml Борис
 | `Lab_6/data` | `users.xml`, `workouts.xml` | — |
 
 ## Требования к коммитам
-
-Коммиты делаются часто и по одной задаче, сообщения — информативные:
 
 ```
 Lab_2: A4 — наибольшее из двух чисел (тернарный оператор)
