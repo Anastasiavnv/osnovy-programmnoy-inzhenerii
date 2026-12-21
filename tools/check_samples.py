@@ -219,7 +219,8 @@ def main():
          "(а почему не дождь) () (()).\n",
          "Укороченный текст: Падал прошлогодний снег.", "A1: удаление скобок"),
         ("Lab_5/A2.py",
-         "He jests at scars. That never felt a wound!        Hello, friend!    Are you OK?\n",
+         "He jests at scars. That never felt a wound!   Hello, friend!   "
+         "Are you OK?\n",
          "He jests at scars.\nThat never felt a wound!\nHello, friend!\n"
          "Are you OK?\nПредложений в тексте: 4", "A2: предложения"),
         ("Lab_5/A3.py", "New York City\n", "NYC", "A3: аббревиатура NYC"),
